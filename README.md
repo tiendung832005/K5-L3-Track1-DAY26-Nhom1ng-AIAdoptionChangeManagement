@@ -1,5 +1,17 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+## Bài nộp của nhóm `Nhom1ng`
+
+| Mục | Nội dung |
+|---|---|
+| Nhóm | `Nhom1ng` — 1 thành viên (lớp lẻ người): **Tạ Tiến Dũng** · `2A202603526` · Track 1 · [TEAM.md](TEAM.md) |
+| Tình huống | Antigravity IDE Agent · học viên `K5 Track 1` · `W1` code & test, `W2` báo cáo theo Rubric, `W3` kiểm quy cách & nộp repo |
+| Quyết định | **SỬA** (đề xuất có điều kiện, chưa phải kết quả pilot) |
+| Dashboard Hành Động v2 | [report/dashboard-v2.md](report/dashboard-v2.md) |
+| Memo quyết định | [report/decision-memo.md](report/decision-memo.md) |
+
+---
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập
